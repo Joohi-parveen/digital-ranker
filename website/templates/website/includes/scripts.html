@@ -19,7 +19,7 @@
 <script src="{% static 'assets/js/plugins/slick.min.js' %}"></script>
 
 <!--====== Magnific Popup ======-->
-<script src="{% static 'assets/js/plugins/jquery.magnific-popup.min.js' %}"></script>
+<!--<script src="{% static 'assets/js/plugins/jquery.magnific-popup.min.js' %}"></script>-->
 
 <!--====== Waypoints ======-->
 <script src="{% static 'assets/js/plugins/jquery.waypoints.js' %}"></script>
@@ -28,7 +28,7 @@
 <script src="{% static 'assets/js/plugins/jquery.counterup.min.js' %}"></script>
 
 <!--====== AOS ======-->
-<script src="{% static 'assets/js/plugins/aos.js' %}"></script>
+<!--<script src="{% static 'assets/js/plugins/aos.js' %}"></script>-->
 
 <!--====== Theme JS ======-->
 <script src="{% static 'assets/js/theme.js' %}"></script>
@@ -57,4 +57,43 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
+</script>
+
+<script> 
+
+jQuery(document).ready(function ($) {
+    var $popup = $('#formPopup');
+    var showTimer;
+
+    function showPopup() {
+        $popup.addClass('active');
+    }
+
+    function schedulePopup(delay) {
+        clearTimeout(showTimer);
+
+        showTimer = setTimeout(function () {
+            showPopup();
+        }, delay);
+    }
+
+    // First popup: 10 seconds after page load
+    schedulePopup(10000);
+
+    // Close popup and show it again after 30 seconds
+    $('.popup-close').on('click', function () {
+        $popup.removeClass('active');
+        schedulePopup(300000);
+    });
+
+    // Optional: close when clicking the dark overlay
+    $popup.on('click', function (e) {
+        if ($(e.target).is('#formPopup')) {
+            $popup.removeClass('active');
+            schedulePopup(300000);
+        }
+    });
+});
+
+
 </script>

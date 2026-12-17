@@ -1,0 +1,519 @@
+{% extends 'website/layouts/base.html' %}
+{% load static %}
+
+{% block title %}AI Adoption in Digital Marketing Report | AI Digital Ranker{% endblock %}
+
+{% block meta %}
+<meta name="description" content="Download our in-depth research report examining AI adoption levels, agency growth effects, and productivity benchmarks across the digital marketing ecosystem.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+
+<style>
+    /* Ensure body allows smooth scrolling & sidebar pinning */
+    body {
+        overflow-x: visible !important;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<!--====== Start Page Hero Section ======-->
+<section class="page-hero bg_cover p-r z-1" data-src="{% static 'assets/images/page-bg.jpg' %}"
+    style="background-image: url(&quot;{% static 'assets/images/page-bg.jpg' %}&quot;); background-position: center;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="page-content text-center">
+                    <h1 class="text-white">AI Adoption in Digital Marketing</h1>
+                    <ul class="breadcrumb-nav">
+                        <li><a href="{% url 'home' %}">Home</a></li>
+                        <li><a href="{% url 'reports_list' %}" class="text-white">/ Reports</a></li>
+                        <li class="text-white">/ AI Adoption in Digital Marketing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="report-detail-sec pt-80 pb-80">
+    <div class="container">
+        <div class="row g-5">
+        
+            <div class="col-lg-7 col-xl-8 report-content-col">
+                
+                <!-- Section 2: What's Inside Our Report -->
+                <div class="report-section-block mb-4">
+
+                    <p>Our AI Adoption in Indian Digital Marketing Agencies Report examines current trends in adoption, application areas, impact on business, challenges and adaptation by Indian digital marketing agencies to the AI industry.</p>
+
+                    <h2 class="section-heading">What's Inside <span>Our Report</span></h2>
+                    
+                    <ul class="report-checklist">
+                        <li>
+                            <i class="fa-solid fa-check check-icon"></i>
+                            Examines AI adoption levels, commonly used tools, and the percentage of daily agency work supported by AI.
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check check-icon"></i>
+                            Covers weekly time savings, productivity improvements, and reported effects of AI on agency growth.
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check check-icon"></i>
+                            Explores AI SEO, AI content, automation, website development, and increased use of AI search optimization.
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check check-icon"></i>
+                            Highlights concerns around accuracy, privacy, training, costs, implementation into workflows, and the way agencies are expecting AI to transform digital marketing.
+                        </li>
+                    </ul>
+
+                    <p class="report-lead-text"> This gives a data-backed perspective on the process of adoption of AI among Indian digital marketing agencies and the strategies that they are employing. AI digital Ranker addresses both the opportunities and challenges that will shape the next stage of AI digital marketing.  </p>
+
+                    <!-- CTA Button 1 -->
+                    <button type="button" class="report-download-cta-btn js-report-download-trigger">
+                        <span>Download the full report</span>
+                        <i class="fa-solid fa-download"></i>
+                    </button>
+                </div>
+
+                <hr class="my-4" style="border-color: #bfbfbf;">
+
+                <!-- Section 3: Who Can Use This Report? (Icon + Badge Layout) -->
+                <div class="report-section-block mb-4">
+                    <h2 class="section-heading">Who Can Use <span>This Report?</span></h2>
+                    
+                    <div class="report-audience-grid">
+                        <div class="report-audience-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <p class="card-text">Digital Marketing Agencies</p>
+                        </div>
+
+                        <div class="report-audience-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-users-gear"></i>
+                            </div>
+                            <p class="card-text">Agency Founders & Decision-Makers</p>
+                        </div>
+
+                        <div class="report-audience-card">
+                            <div class="card-icon">
+                                <i class="fa-solid fa-chart-pie"></i>
+                            </div>
+                            <p class="card-text">SEO & Content Strategists</p>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-4" style="border-color: #bfbfbf;">
+
+                <!-- Section 4: Key Statistics / Highlights Cards -->
+                <div class="report-section-block mb-4">
+                    <h2 class="section-heading">AI Adoption: <span>India's Current Landscape</span></h2>
+                    
+                    <div class="report-stats-grid">
+                        <!-- Stat 1 -->
+                        <div class="report-stat-card">
+                            <div class="stat-icon-wrap">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <div class="stat-value">85.7%</div>
+                            <div class="stat-title">Indian Agencies Currently Using AI</div>
+                            <p class="stat-desc">
+                               AI has moved beyond experimentation, with most surveyed agencies already incorporating AI into their operations.
+                            </p>
+                        </div>
+
+                        <!-- Stat 2 -->
+                        <div class="report-stat-card">
+                            <div class="stat-icon-wrap">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <div class="stat-value">80.5%</div>
+                            <div class="stat-title">Agencies Using Gemini & LLMs</div>
+                            <p class="stat-desc">
+                                Gemini has emerged as one of the most widely adopted AI tools among the surveyed agencies.
+                            </p>
+                        </div>
+
+                        <!-- Stat 3 -->
+                        <div class="report-stat-card">
+                            <div class="stat-icon-wrap">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                            </div>
+                            <div class="stat-value">66.1%</div>
+                            <div class="stat-title">Optimizing for AI-Powered Search</div>
+                            <p class="stat-desc">
+                                AI-powered search is becoming a major agency priority as marketers adapt to new search and discovery experiences.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button 2 -->
+                    <button type="button" class="report-download-cta-btn js-report-download-trigger">
+                        <span>Download the full report</span>
+                        <i class="fa-solid fa-download"></i>
+                    </button>
+                </div>
+
+                <hr class="my-4" style="border-color: #bfbfbf;">
+
+                <!-- Section 5: Additional Content & Framework -->
+                <div class="report-section-block mb-4">
+                    <h2 class="section-heading">AI Digital Ranker: <span>Turning AI Adoption Into Smarter Digital Marketing</span></h2>
+                    
+                    <ul class="report-checklist">
+                        <li>
+                            <i class="fa-solid fa-check check-icon"></i>
+                            <strong>10+ Years of Search & Technical Expertise:</strong> Proven methodology navigating continuous algorithmic shifts.
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check check-icon"></i>
+                            <strong>Generative Engine Optimization (GEO):</strong> Structured citation blueprints specifically calibrated for LLMs.
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check check-icon"></i>
+                            <strong>Integrated Search + AI Framework:</strong> Uniting technical site foundations with multi-modal content acceleration.
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check check-icon"></i>
+                            <strong>Enterprise Security & Data Ethics:</strong> Zero-leakage client data safety protocols and strictly validated output.
+                        </li>
+                    </ul>
+
+                    <!-- CTA Button 3 -->
+                    <button type="button" class="report-download-cta-btn js-report-download-trigger">
+                        <span>Download the full report</span>
+                        <i class="fa-solid fa-download"></i>
+                    </button>
+                </div>
+
+                <hr class="my-4" style="border-color: #bfbfbf;">
+
+                <!-- Section 6: FAQs -->
+                <div class="report-section-block mb-4">
+                    <h2 class="section-heading">FAQs: <span>AI Adoption & Digital Marketing</span></h2>
+                    
+                    <div class="accordion report-faq-accordion" id="reportFaqAccordion">
+                        <!-- FAQ 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFaqOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFaqOne" aria-expanded="true" aria-controls="collapseFaqOne">
+                                    What is AI adoption in digital marketing?
+                                </button>
+                            </h2>
+                            <div id="collapseFaqOne" class="accordion-collapse collapse show" aria-labelledby="headingFaqOne" data-bs-parent="#reportFaqAccordion">
+                                <div class="accordion-body">
+                                    AI adoption refers to integrating artificial intelligence tools, machine learning algorithms, and large language models (LLMs) into workflows such as search engine optimization, content strategy, data intelligence, customer segmentation, and campaign execution.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFaqTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFaqTwo" aria-expanded="false" aria-controls="collapseFaqTwo">
+                                    How is AI currently being used by digital marketing agencies?
+                                </button>
+                            </h2>
+                            <div id="collapseFaqTwo" class="accordion-collapse collapse" aria-labelledby="headingFaqTwo" data-bs-parent="#reportFaqAccordion">
+                                <div class="accordion-body">
+                                    Agencies leverage AI primarily for automated data auditing, conversational search analysis, automated meta and schema generation, rapid creative brainstorming, keyword clustering, and predictive audience targeting.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFaqThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFaqThree" aria-expanded="false" aria-controls="collapseFaqThree">
+                                    How much time can AI save marketing teams?
+                                </button>
+                            </h2>
+                            <div id="collapseFaqThree" class="accordion-collapse collapse" aria-labelledby="headingFaqThree" data-bs-parent="#reportFaqAccordion">
+                                <div class="accordion-body">
+                                    Survey respondents reported saving an average of 12 to 18 hours per team member weekly on repetitive analytical and initial drafting tasks, enabling more dedicated focus on strategic positioning and conversion optimization.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFaqFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFaqFour" aria-expanded="false" aria-controls="collapseFaqFour">
+                                    Is AI replacing human marketers in agencies?
+                                </button>
+                            </h2>
+                            <div id="collapseFaqFour" class="accordion-collapse collapse" aria-labelledby="headingFaqFour" data-bs-parent="#reportFaqAccordion">
+                                <div class="accordion-body">
+                                    No. Findings show that agencies use AI to augment human capabilities rather than replace them. Human judgment, strategic context, domain authority, and brand tone refinement remain indispensable.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FAQ 5 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFaqFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFaqFive" aria-expanded="false" aria-controls="collapseFaqFive">
+                                    What are the biggest challenges of AI adoption?
+                                </button>
+                            </h2>
+                            <div id="collapseFaqFive" class="accordion-collapse collapse" aria-labelledby="headingFaqFive" data-bs-parent="#reportFaqAccordion">
+                                <div class="accordion-body">
+                                    The top reported challenges include maintaining factual accuracy, safeguarding client data confidentiality, managing software subscription costs, and providing comprehensive training for team members.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-5 col-xl-4">
+                <div class="report-sidebar-sticky">
+                    <div class="report-callback-card" id="reportCallbackCard">
+                        <h3 class="form-card-title">Request a Call Back Now</h3>
+
+                        <div class="report-success-banner" id="reportSuccessBanner">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <strong>Thank You! Your Report is Ready</strong>
+                            <p>Your PDF download has started automatically. Our team will also reach out if you requested a consultation.</p>
+                        </div>
+
+                        <form id="reportDownloadForm" novalidate>
+
+                            <div class="report-form-group">
+                                <!-- <label for="report_user_name">Full Name <span class="text-danger">*</span></label> -->
+                                <input type="text" id="report_user_name" class="report-form-control" placeholder="Enter your full name" required>
+                                <div class="report-input-feedback" id="feedback_name">Please enter your full name.</div>
+                            </div>
+
+                            <div class="report-form-group">
+                                <!-- <label for="report_user_email">Work Email <span class="text-danger">*</span></label> -->
+                                <input type="email" id="report_user_email" class="report-form-control" placeholder="name@company.com" required>
+                                <div class="report-input-feedback" id="feedback_email">Please enter a valid work email address.</div>
+                            </div>
+
+                            <div class="report-form-group">
+                                <!-- <label for="report_user_phone">Mobile No <span class="text-danger">*</span></label> -->
+                                <input type="tel" id="report_user_phone" class="report-form-control" placeholder="e.g. +91 9876543210" required>
+                                <div class="report-input-feedback" id="feedback_phone">Please enter a valid phone number.</div>
+                            </div>
+
+                            <div class="report-form-group">
+                                <!-- <label for="report_user_message">Type Your Message (Optional)</label> -->
+                                <textarea id="report_user_message" class="report-form-control" rows="3" placeholder="Tell us about your organization or key questions..."></textarea>
+                            </div>
+
+                            <button type="submit" class="report-submit-btn" id="reportSubmitBtn">
+                                <span>Download Report</span>
+                                <i class="fa-solid fa-file-arrow-down"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const callbackCard = document.getElementById('reportCallbackCard');
+    const downloadForm = document.getElementById('reportDownloadForm');
+    const successBanner = document.getElementById('reportSuccessBanner');
+    const submitBtn = document.getElementById('reportSubmitBtn');
+
+    const nameInput = document.getElementById('report_user_name');
+    const emailInput = document.getElementById('report_user_email');
+    const phoneInput = document.getElementById('report_user_phone');
+
+    const feedbackName = document.getElementById('feedback_name');
+    const feedbackEmail = document.getElementById('feedback_email');
+    const feedbackPhone = document.getElementById('feedback_phone');
+
+    // Path to the downloadable report PDF
+    const reportPdfUrl = "{% static 'assets/reports/ai-adoption-digital-marketing-report-2026.pdf' %}";
+
+    let highlightTimeout = null;
+
+    /**
+     * Reusable action: Scroll smoothly to callback form and apply glowing pulse effect
+     */
+    function focusAndHighlightForm() {
+        if (!callbackCard) return;
+
+        // Smooth scroll to form card
+        const yOffset = -90;
+        const y = callbackCard.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+
+        // Apply pulse highlight class
+        callbackCard.classList.remove('report-highlight-pulse');
+        void callbackCard.offsetWidth; // Trigger reflow
+        callbackCard.classList.add('report-highlight-pulse');
+
+        // Remove pulse after 4.5 seconds
+        clearTimeout(highlightTimeout);
+        highlightTimeout = setTimeout(function () {
+            callbackCard.classList.remove('report-highlight-pulse');
+        }, 4500);
+
+        // Focus first unfilled field
+        if (!nameInput.value.trim()) {
+            nameInput.focus();
+        } else if (!emailInput.value.trim()) {
+            emailInput.focus();
+        } else if (!phoneInput.value.trim()) {
+            phoneInput.focus();
+        }
+    }
+
+    // Attach handler to all "Download the full report" CTA buttons
+    const ctaTriggers = document.querySelectorAll('.js-report-download-trigger');
+    ctaTriggers.forEach(function (button) {
+        button.addEventListener('click', function (e) {
+            e.preventDefault();
+            focusAndHighlightForm();
+        });
+    });
+
+    /**
+     * Input validation helpers
+     */
+    function isValidEmail(email) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+
+    function isValidPhone(phone) {
+        // Allows digits, spaces, hyphens, plus, parenthesis, minimum 7 digits
+        const cleanDigits = phone.replace(/\D/g, '');
+        return cleanDigits.length >= 7 && cleanDigits.length <= 15;
+    }
+
+    // Clear validation error on field input
+    [nameInput, emailInput, phoneInput].forEach(function (input) {
+        input.addEventListener('input', function () {
+            this.classList.remove('is-invalid-input');
+            const feedbackId = 'feedback_' + this.id.replace('report_user_', '');
+            const feedbackEl = document.getElementById(feedbackId);
+            if (feedbackEl) feedbackEl.style.display = 'none';
+        });
+    });
+
+    /**
+     * Handle Form Submission
+     */
+    if (downloadForm) {
+        downloadForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            let isValid = true;
+
+            // Validate Name
+            const nameVal = nameInput.value.trim();
+            if (!nameVal) {
+                nameInput.classList.add('is-invalid-input');
+                feedbackName.style.display = 'block';
+                isValid = false;
+            } else {
+                nameInput.classList.remove('is-invalid-input');
+                feedbackName.style.display = 'none';
+            }
+
+            // Validate Email
+            const emailVal = emailInput.value.trim();
+            if (!emailVal || !isValidEmail(emailVal)) {
+                emailInput.classList.add('is-invalid-input');
+                feedbackEmail.style.display = 'block';
+                isValid = false;
+            } else {
+                emailInput.classList.remove('is-invalid-input');
+                feedbackEmail.style.display = 'none';
+            }
+
+            // Validate Phone
+            const phoneVal = phoneInput.value.trim();
+            if (!phoneVal || !isValidPhone(phoneVal)) {
+                phoneInput.classList.add('is-invalid-input');
+                feedbackPhone.style.display = 'block';
+                isValid = false;
+            } else {
+                phoneInput.classList.remove('is-invalid-input');
+                feedbackPhone.style.display = 'none';
+            }
+
+            if (!isValid) {
+                focusAndHighlightForm();
+                return;
+            }
+
+            // Button loading UX
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin me-2"></i> Generating Download...';
+
+            // Simulate quick verification and initiate PDF download
+            setTimeout(function () {
+                // Show success message
+                successBanner.style.display = 'block';
+
+                // Trigger file download via invisible link
+                const downloadLink = document.createElement('a');
+                downloadLink.href = reportPdfUrl;
+                downloadLink.download = 'AI-Adoption-in-Digital-Marketing-Report-2026.pdf';
+                document.body.appendChild(downloadLink);
+                downloadLink.click();
+                document.body.removeChild(downloadLink);
+
+                // Reset button state
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<i class="fa-solid fa-check me-2"></i> Downloaded Successfully';
+
+                // Optional: reset fields after 3 seconds
+                setTimeout(function () {
+                    downloadForm.reset();
+                    submitBtn.innerHTML = '<span>Download Report</span> <i class="fa-solid fa-file-arrow-down"></i>';
+                }, 3500);
+
+            }, 600);
+        });
+    }
+
+    /**
+     * GSAP ScrollTrigger Pinning for Callback Form inside ScrollSmoother
+     * Matches the pin-spacer pattern used across the website
+     */
+    setTimeout(function () {
+        if (typeof ScrollTrigger !== 'undefined') {
+            const sidebarWrap = document.querySelector('.report-sidebar-sticky');
+            const mainContent = document.querySelector('.report-content-col');
+
+            ScrollTrigger.matchMedia({
+                "(min-width: 992px)": function () {
+                    if (sidebarWrap && mainContent) {
+                        const contentHeight = mainContent.offsetHeight;
+                        const sidebarHeight = sidebarWrap.offsetHeight;
+
+                        if (contentHeight > sidebarHeight) {
+                            ScrollTrigger.create({
+                                trigger: sidebarWrap,
+                                start: "top 80px",
+                                end: () => "+=" + (mainContent.offsetHeight - sidebarWrap.offsetHeight),
+                                pin: true,
+                                pinSpacing: false,
+                                invalidateOnRefresh: true
+                            });
+                        }
+                    }
+                }
+            });
+        }
+    }, 400);
+});
+</script>
+{% endblock %}

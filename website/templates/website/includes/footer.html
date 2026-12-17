@@ -16,10 +16,10 @@
                         <div class="footer-widget footer-about-widget mb-40" data-aos="fade-up" data-aos-duration="800">
                             <div class="widget-content">
                                 <div class="footer-logo mb-30">
-                                    <a href="#"><img src="{% static 'assets/images/sideline-logo.png' %}"
+                                    <a><img src="{% static 'assets/images/sideline-logo.png' %}"
                                             alt="Brand Logo"></a>
                                 </div>
-                                <p> AI Digital Ranker specializes in AI-powered search optimization, helping
+                                <p>AI Digital Ranker specializes in AI-powered search optimization, helping
                                     brands gain visibility across Google AI Overviews, ChatGPT, Gemini, and
                                     Perplexity.
                                 </p>
@@ -31,7 +31,7 @@
                                 </div>
                             </div>
                         </div>
-                    </div>              
+                    </div>
                     <div class="col-lg-5 col-md-12 order-3 order-lg-2">
                         <div class="row">
                             <div class="col-md-6">
@@ -39,15 +39,15 @@
                                 <div class="footer-widget footer-nav-widget mb-40" data-aos="fade-up"
                                     data-aos-duration="1000">
                                     <div class="widget-content">
-                                        <div class="widget-title">Quick Links</div>
+                                        <div class="widget-title">AI SEO Services</div>
                                         <div class="line-wrap"><span></span><span></span><span></span></div>
                                         <ul class="widget-nav">
-                                            <li><a href="ai-seo-agency-india.php">AI SEO Agency</a></li>
-                                            <li><a href="#">Industries</a></li>
-                                            <li><a href="#">Case Studies</a></li>
-                                            <li><a href="#">About</a></li>
-                                            <li><a href="#">Blog</a></li>
-                                            <li><a href="#">Contact</a></li>
+                                            <li><a href="https://aidigitalranker.com/ai-seo-agency-india/">AI SEO Agency India</a></li>
+                                            <li><a href="https://aidigitalranker.com/india/delhi-ncr/ai-seo-agency-delhi">AI SEO Agency Delhi</a></li>
+                                            <li><a href="https://aidigitalranker.com/answer-engine-optimization-services/">AEO Service</a></li>
+                                            <li><a href="https://aidigitalranker.com/generative-engine-optimization-services/">GEO Service</a></li>
+                                            <li><a href="{% url 'service_detail' 'chatgpt-seo-services' %}"> ChatGPT SEO Service </a></li>
+                                            <li><a href="{% url 'service_detail' 'local-ai-seo-services' %}"> Local AI SEO Services </a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -57,15 +57,15 @@
                                 <div class="footer-widget footer-nav-widget mb-40" data-aos="fade-up"
                                     data-aos-duration="1200">
                                     <div class="widget-content">
-                                        <div class="widget-title">Industries</div>
+                                        <div class="widget-title">Quick Links</div>
                                         <div class="line-wrap"><span></span><span></span><span></span></div>
                                         <ul class="widget-nav">
-                                            <li><a href="#">Ecommerce</a></li>
-                                            <li><a href="#">Real Estate</a></li>
-                                            <li><a href="#">Healthcare</a></li>
-                                            <li><a href="#">Fashion & Apparel</a></li>
-                                            <li><a href="#">Jewelry & Luxury Brands</a></li>
-                                            <li><a href="#">Automotive</a></li>
+                                            <li><a href="https://aidigitalranker.com/">Home</a></li>
+                                            <li><a href="https://aidigitalranker.com/case-study/">Case Studies</a></li>
+                                            <!--<li><a href="#">Healthcare</a></li>-->
+                                            <!--<li><a href="#">Fashion & Apparel</a></li>-->
+                                            <li><a href="https://aidigitalranker.com/blog/">Blog</a></li>
+                                            <li><a href="https://aidigitalranker.com/contact/">Contact</a></li>
                                         </ul>
                                     </div>
                                 </div>
@@ -84,7 +84,7 @@
                                         <i class="fa fa-map-marker-alt"></i>
                                     </div>
                                     <div class="info">
-                                        <p>3rd Floor NDM-1, NSP, Pitampura, Delhi 110034</p>
+                                        <a href="https://maps.app.goo.gl/H4a18exdugN9gicT8" class="text-white" >3rd Floor NDM-1, NSP, Pitampura, Delhi 110034 </a>
                                     </div>
                                 </div>
                                 <div class="orbia-info-box style-two mb-20">
@@ -125,8 +125,8 @@
                     <div class="col-lg-6">
                         <!--=== Copyright link ===-->
                         <div class="copyright-link text-lg-end text-center">
-                            <a href="#">Terms & Conditions</a>
-                            <a href="#">Privacy Policy</a>
+                            <a>Terms & Conditions</a>
+                            <a>Privacy Policy</a>
                         </div>
                     </div>
                 </div>
@@ -135,5 +135,582 @@
     </div>
 </footer>
 <!--======  End Footer  ======-->
+
 </div>
 </div>
+
+
+<style>
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  width: 55px;
+  height: 55px;
+  background-color: #4cca5a;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  animation: whatsapp-pulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  animation-play-state: paused;
+}
+
+.whatsapp-float svg {
+  width: 50px;
+  height: 50px;
+}
+
+@keyframes whatsapp-pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.08);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+.form-popup {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.form-popup.active {
+    display: flex;
+}
+
+.popup-modal-card {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    max-height: 94vh;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(0, 0, 0, 0.05);
+    overflow-y: auto;
+    overflow-x: hidden;
+    animation: popupModalFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes popupModalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.96) translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.popup-close-btn {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    border: none;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    z-index: 10;
+    background: #f1f5f9;
+    color: #475569;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.popup-close-btn:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+    transform: rotate(90deg);
+}
+
+/* Left Column Styling */
+.popup-info-col {
+    background: linear-gradient(175deg, #f7f4fa 0%, #f1ecf7 100%);
+    padding: 36px 32px;
+    border-right: 1px solid #e9e2f0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.popup-tag-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(107, 46, 136, 0.08);
+    color: #6B2E88;
+    border: 1px solid rgba(107, 46, 136, 0.2);
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 50px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.popup-info-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2A245C;
+    line-height: 1.25;
+    margin-top: 14px;
+    margin-bottom: 8px;
+    font-family: 'Ubuntu', 'DM Sans', sans-serif;
+}
+
+.popup-info-title span.highlight-brand {
+    background: linear-gradient(266deg, #2a245c -1.18%, #6b2e88 96.14%);    
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.popup-info-desc {
+    font-size: 13.5px;
+    color: #4b4668;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.popup-feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 22px 0;
+}
+
+.popup-feature-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #2A245C;
+    margin-bottom: 8px;
+}
+
+.popup-feature-list li i {
+    color: #6B2E88;
+    font-size: 14px;
+}
+
+/* Stats Row */
+.popup-stats-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e9e2f0;
+    box-shadow: 0 4px 12px rgba(42, 36, 92, 0.04);
+    margin-bottom: 18px;
+}
+
+.popup-stat-item {
+    text-align: center;
+    flex: 1;
+}
+
+.popup-stat-item:not(:last-child) {
+    border-right: 1px solid #f1ecf7;
+}
+
+.popup-stat-number {
+    font-size: 18px;
+    font-weight: 800;
+    color: #6B2E88;
+    line-height: 1;
+    display: block;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.popup-stat-label {
+    font-size: 11px;
+    color: #6b6684;
+    font-weight: 600;
+    margin-top: 4px;
+    display: block;
+}
+
+/* WhatsApp CTA Card */
+.popup-whatsapp-card {
+    background: #ffffff;
+    border: 1px solid #d9f3df;
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 3px 8px rgba(37, 211, 102, 0.08);
+    margin-bottom: 14px;
+}
+
+.popup-whatsapp-card .wa-icon {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    background: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.popup-whatsapp-card .wa-text {
+    flex: 1;
+}
+
+.popup-whatsapp-card .wa-text strong {
+    font-size: 12.5px;
+    color: #2A245C;
+    display: block;
+    line-height: 1.2;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.popup-whatsapp-card .wa-text span {
+    font-size: 11px;
+    color: #6b6684;
+}
+
+.popup-whatsapp-btn {
+    background: #f0fdf4;
+    color: #16a34a;
+    border: 1px solid #86efac;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.popup-whatsapp-btn:hover {
+    background: #22c55e;
+    color: #ffffff;
+    border-color: #22c55e;
+}
+
+.popup-security-note {
+    font-size: 11px;
+    color: #6b6684;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0;
+}
+
+.popup-security-note i {
+    color: #6B2E88;
+    font-size: 12px;
+}
+
+/* Right Column (Form) */
+.popup-form-col {
+    padding: 36px 34px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.popup-form-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2A245C;
+    margin-bottom: 4px;
+    font-family: 'Ubuntu', 'DM Sans', sans-serif;
+}
+
+.popup-form-desc {
+    font-size: 13px;
+    color: #6b6684;
+    margin-bottom: 22px;
+}
+
+.popup-input-wrapper {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.popup-input-icon {
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6b6684;
+    font-size: 15px;
+    pointer-events: none;
+    transition: color 0.2s;
+}
+
+.popup-input-wrapper textarea + .popup-input-icon,
+.popup-input-wrapper .popup-textarea-icon {
+    top: 18px;
+    transform: none;
+}
+
+.popup-form-pill-input {
+    width: 100%;
+    background: #ffffff;
+    border: 1.5px solid #dcd7e4;
+    border-radius: 50px;
+    padding: 12px 20px 12px 46px;
+    font-size: 14px;
+    color: #2A245C;
+    outline: none;
+    transition: all 0.25s ease;
+    font-family: inherit;
+}
+
+.popup-form-pill-textarea {
+    width: 100%;
+    background: #ffffff;
+    border: 1.5px solid #dcd7e4;
+    border-radius: 18px;
+    padding: 12px 20px 12px 46px;
+    font-size: 14px;
+    color: #2A245C;
+    outline: none;
+    transition: all 0.25s ease;
+    font-family: inherit;
+    resize: none;
+}
+
+.popup-form-pill-input:focus,
+.popup-form-pill-textarea:focus {
+    background: #ffffff;
+    border-color: #6B2E88;
+    box-shadow: 0 0 0 4px rgba(107, 46, 136, 0.12);
+}
+
+.popup-input-wrapper:focus-within .popup-input-icon {
+    color: #6B2E88;
+}
+
+.popup-submit-pill-btn {
+    width: 100%;
+    background: linear-gradient(266deg, #2a245c -1.18%, #6b2e88 96.14%);
+    background-size: 150% 100%;
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 13px 24px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+    box-shadow: 0 6px 18px rgba(107, 46, 136, 0.35);
+    margin-top: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.popup-submit-pill-btn:hover {
+    background-position: 100% 0;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(107, 46, 136, 0.45);
+}
+
+@media (max-width: 768px) {
+    .popup-info-col {
+        padding: 24px 20px;
+        border-right: none;
+        border-bottom: 1px solid #e2e8f0;
+    }
+    .popup-form-col {
+        padding: 24px 20px;
+    }
+    .popup-info-title {
+        font-size: 20px;
+    }
+}
+</style>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/+918929222448"
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with us on WhatsApp">
+
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175.216 175.552"><defs><linearGradient id="b" x1="85.915" x2="86.535" y1="32.567" y2="137.092" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#57d163"/><stop offset="1" stop-color="#23b33a"/></linearGradient><filter id="a" width="1.115" height="1.114" x="-.057" y="-.057" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.531"/></filter></defs><path fill="#b3b3b3" d="m54.532 138.45 2.235 1.324c9.387 5.571 20.15 8.518 31.126 8.523h.023c33.707 0 61.139-27.426 61.153-61.135.006-16.335-6.349-31.696-17.895-43.251A60.75 60.75 0 0 0 87.94 25.983c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.312-6.179 22.558zm-40.811 23.544L24.16 123.88c-6.438-11.154-9.825-23.808-9.821-36.772.017-40.556 33.021-73.55 73.578-73.55 19.681.01 38.154 7.669 52.047 21.572s21.537 32.383 21.53 52.037c-.018 40.553-33.027 73.553-73.578 73.553h-.032c-12.313-.005-24.412-3.094-35.159-8.954zm0 0" filter="url(#a)"/><path fill="#fff" d="m12.966 161.238 10.439-38.114a73.42 73.42 0 0 1-9.821-36.772c.017-40.556 33.021-73.55 73.578-73.55 19.681.01 38.154 7.669 52.047 21.572s21.537 32.383 21.53 52.037c-.018 40.553-33.027 73.553-73.578 73.553h-.032c-12.313-.005-24.412-3.094-35.159-8.954z"/><path fill="url(#linearGradient1780)" d="M87.184 25.227c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.312-6.179 22.559 23.146-6.069 2.235 1.324c9.387 5.571 20.15 8.518 31.126 8.524h.023c33.707 0 61.14-27.426 61.153-61.135a60.75 60.75 0 0 0-17.895-43.251 60.75 60.75 0 0 0-43.235-17.929z"/><path fill="url(#b)" d="M87.184 25.227c-33.733 0-61.166 27.423-61.178 61.13a60.98 60.98 0 0 0 9.349 32.535l1.455 2.313-6.179 22.558 23.146-6.069 2.235 1.324c9.387 5.571 20.15 8.517 31.126 8.523h.023c33.707 0 61.14-27.426 61.153-61.135a60.75 60.75 0 0 0-17.895-43.251 60.75 60.75 0 0 0-43.235-17.928z"/><path fill="#fff" fill-rule="evenodd" d="M68.772 55.603c-1.378-3.061-2.828-3.123-4.137-3.176l-3.524-.043c-1.226 0-3.218.46-4.902 2.3s-6.435 6.287-6.435 15.332 6.588 17.785 7.506 19.013 12.718 20.381 31.405 27.75c15.529 6.124 18.689 4.906 22.061 4.6s10.877-4.447 12.408-8.74 1.532-7.971 1.073-8.74-1.685-1.226-3.525-2.146-10.877-5.367-12.562-5.981-2.91-.919-4.137.921-4.746 5.979-5.819 7.206-2.144 1.381-3.984.462-7.76-2.861-14.784-9.124c-5.465-4.873-9.154-10.891-10.228-12.73s-.114-2.835.808-3.751c.825-.824 1.838-2.147 2.759-3.22s1.224-1.84 1.836-3.065.307-2.301-.153-3.22-4.032-10.011-5.666-13.647"/></svg>
+</a>
+
+
+
+<!-- High-Converting 2-Column Split Popup Modal -->
+<div class="form-popup d-none" id="formPopup">
+    <div class="popup-modal-card">
+        <button type="button" class="popup-close-btn popup-close" aria-label="Close popup">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        
+        <div class="row g-0">
+            <!-- Left Column: Value Proposition & Stats -->
+            <div class="col-lg-6 popup-info-col">
+                <div>
+                    <span class="popup-tag-pill">
+                        <i class="fa-solid fa-circle-check"></i> FREE SEO AUDIT
+                    </span>
+                    
+                    <h3 class="popup-info-title">
+                        Find What's Holding <br>
+                        Your <span class="highlight-brand">Rankings Back</span>
+                    </h3>
+                    
+                    <p class="popup-info-desc">
+                        A personalized action plan built from your website's <strong>real search data</strong>, not an automated template.
+                    </p>
+
+                    <ul class="popup-feature-list">
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Your top ranking & visibility gaps</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Keywords you're losing to competitors</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span>Actionable 90-day AI search growth roadmap</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <!-- Trust Numbers -->
+                    <div class="popup-stats-row">
+                        <div class="popup-stat-item">
+                            <span class="popup-stat-number">10+</span>
+                            <span class="popup-stat-label">Years Experience</span>
+                        </div>
+                        <div class="popup-stat-item">
+                            <span class="popup-stat-number">500K+</span>
+                            <span class="popup-stat-label">Keywords Ranked</span>
+                        </div>
+                        <div class="popup-stat-item">
+                            <span class="popup-stat-number">98%</span>
+                            <span class="popup-stat-label">Success Rate</span>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp Contact Box -->
+                    <div class="popup-whatsapp-card">
+                        <div class="wa-icon">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div class="wa-text">
+                            <strong>Prefer to chat on WhatsApp?</strong>
+                            <span>Talk to our SEO experts instantly</span>
+                        </div>
+                        <a href="https://wa.me/+918929222448?text=Hi%20AI%20Digital%20Ranker%2C%20I%20would%20like%20to%20get%20a%20Free%20SEO%20Audit%20for%20my%20website." 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="popup-whatsapp-btn">
+                            <i class="fa-brands fa-whatsapp"></i> Chat Now
+                        </a>
+                    </div>
+
+                    <!-- Trust Note -->
+                    <p class="popup-security-note">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>100% Safe & Secure • No Spam • We Respect Your Privacy</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right Column: Submission Form -->
+            <div class="col-lg-6 popup-form-col">
+                <h4 class="popup-form-title">Get Your Free AI SEO Consultation</h4>
+                <p class="popup-form-desc">
+                    Find out where your website stands and which opportunities to prioritize next.
+                </p>
+
+                <form class="lead-submission-form" action="{% url 'contact' %}" method="post">
+                    {% csrf_token %}
+                    <input type="hidden" name="next" value="{{ request.path }}">
+                    <input type="hidden" name="subject" value="Popup Lead: Free AI SEO Consultation">
+                    
+                    <!-- Anti-spam honeypot (hidden from humans, traps automated bots) -->
+                    <div style="position: absolute; left: -9999px; top: -9999px; opacity: 0; pointer-events: none;" aria-hidden="true">
+                        <label for="id_popup_website_url">Website</label>
+                        <input type="text" id="id_popup_website_url" name="website_url" tabindex="-1" autocomplete="off" value="">
+                    </div>
+
+                    <!-- 1. Your Name -->
+                    <div class="popup-input-wrapper">
+                        <i class="fa-regular fa-user popup-input-icon"></i>
+                        <input type="text" class="popup-form-pill-input" name="name" placeholder="Your Name" required>
+                    </div>
+
+                    <!-- 2. Email Address -->
+                    <div class="popup-input-wrapper">
+                        <i class="fa-regular fa-envelope popup-input-icon"></i>
+                        <input type="email" class="popup-form-pill-input" name="email" placeholder="Email Address" required>
+                    </div>
+
+                    <!-- 3. Phone Number -->
+                    <div class="popup-input-wrapper">
+                        <i class="fa-solid fa-phone popup-input-icon"></i>
+                        <input type="tel" class="popup-form-pill-input" name="phone" placeholder="Phone Number" required>
+                    </div>
+
+                    <!-- 4. Message -->
+                    <div class="popup-input-wrapper">
+                        <i class="fa-regular fa-comment-dots popup-input-icon popup-textarea-icon"></i>
+                        <textarea class="popup-form-pill-textarea" name="message" rows="3" placeholder="Message"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="popup-submit-pill-btn submit-btn">
+                        <span>Free AI SEO Consultation</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </form>
+            </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+

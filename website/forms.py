@@ -8,7 +8,7 @@ from website.models import BlogPost, BlogCategory, ContactMessage, Service, Case
 RESERVED_ROOT_SLUGS = {
     'admin', 'dashboard', 'blog', 'blogs', 'about', 'contact', 'services', 
     'service', 'team', 'media', 'static', 'api', 'login', 'logout', 
-    'categories', 'category', 'leads', 'seo', 'thank-you', 'thank_you'
+    'categories', 'category', 'leads', 'seo', 'thank-you', 'thank_you', 'reports'
 }
 
 class BlogCategoryForm(forms.ModelForm):
@@ -392,6 +392,27 @@ class ContactForm(forms.ModelForm):
     def clean_message(self):
         message = self.cleaned_data.get('message', '').strip()
         message = strip_tags(message)
+        
+        # If specific popup fields were submitted, combine them nicely into the message field
+        site_url = self.data.get('target_website', '').strip()
+        service_interest = self.data.get('service_interest', '').strip()
+        challenges = self.data.get('challenges', '').strip()
+        
+        extra_parts = []
+        if site_url:
+            extra_parts.append(f"Website URL: {site_url}")
+        if service_interest:
+            extra_parts.append(f"Looking For: {service_interest}")
+        if challenges:
+            extra_parts.append(f"Business Challenges: {challenges}")
+            
+        if extra_parts:
+            combined_extra = "\n".join(extra_parts)
+            if message:
+                message = f"{message}\n\n--- Additional Details ---\n{combined_extra}"
+            else:
+                message = combined_extra
+
         if len(message) > 2000:
             raise ValidationError("Message cannot exceed 2000 characters.")
         return message

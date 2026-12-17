@@ -444,11 +444,29 @@
 				ease: easeType,
 				scrollTrigger: {
 					trigger: element,
-					start: "top 85%"
+					start: "top 85%",
+					once: true,
+					invalidateOnRefresh: true
 				},
+				onComplete: function () {
+					animationSplitText.revert();
+				}
 			});
 		});
 	}
+
+    // Safe ScrollTrigger refresh after images, sliders, and web fonts settle
+    if (typeof ScrollTrigger !== 'undefined') {
+        window.addEventListener('load', function () {
+            ScrollTrigger.refresh();
+        }, { once: true });
+
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(function () {
+                ScrollTrigger.refresh();
+            });
+        }
+    }
 
 
     //====== Item Active

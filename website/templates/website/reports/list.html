@@ -1,0 +1,80 @@
+{% extends 'website/layouts/base.html' %}
+{% load static %}
+
+{% block title %}Industry Trends & Research Reports | AI Digital Ranker{% endblock %}
+
+{% block meta %}
+<meta name="description" content="Explore authoritative industry research reports, AI search benchmarks, and digital marketing insights published by AI Digital Ranker.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+{% endblock %}
+
+{% block content %}
+
+<!--====== Start Page Hero Section ======-->
+
+<section class="page-hero bg_cover p-r z-1" data-src="{% static 'assets/images/page-bg.jpg' %}"
+    style="background-image: url(&quot;{% static 'assets/images/page-bg.jpg' %}&quot;); background-position: center;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="page-content text-center">
+                    <h1 class="text-white">Research & Trends Reports</h1>
+                    <ul class="breadcrumb-nav">
+                        <li><a href="{% url 'home' %}">Home</a></li>
+                        <li class="text-white">/ Reports</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="reports-listing-sec pt-80 pb-80">
+    <div class="container">
+
+        <div class="section-title text-center mb-5">
+            <h2 class="reports-section-title text-anm mb-1">
+                Results We've Delivered <span> For Real Businesses </span>
+            </h2>
+            <p> Our reports cover the latest trends and insights in digital marketing and e-commerce. Data-backed insights to help businesses stay ahead of the competition. </p>
+        </div>
+
+        <div class="row g-4">
+           
+            <div class="col-xl-4 col-md-6 col-12">
+                <div class="report-card-item">
+                    <div class="report-card-thumb-wrap">
+                        <img src="{% static 'assets/images/3d-rendering-futuristic-technologies.jpg' %}" alt="AI Adoption in Digital Marketing Report" class="report-card-thumb">
+                        <span class="report-card-badge">Featured Study</span>
+                    </div>
+                    <div class="report-card-body">
+                        <div class="report-card-meta">
+                            <span><i class="fa-regular fa-calendar me-1"></i> Nov 2026</span>
+                            <span><i class="fa-regular fa-clock me-1"></i> 18 Min Read</span>
+                        </div>
+                        <h3 class="report-card-title">
+                            <a href="{% url 'report_detail' 'indian-digital-marketing-agencies-ai-report-2026' %}">
+                                AI Adoption in Indian Digital Marketing Agencies Report 2026
+                            </a>
+                        </h3>
+                        <p class="report-card-excerpt">
+                           Our AI Adoption in Indian Digital Marketing Agencies Report examines current trends in adoption, application areas, impact on business, challenges and adaptation by Indian digital marketing agencies to the AI industry.
+                        </p>
+                        <div class="report-card-footer">
+                            <a href="{% url 'report_detail' 'indian-digital-marketing-agencies-ai-report-2026' %}" class="report-read-more-btn">
+                                <span>Read More</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <span class="report-format-pill"><i class="fa-regular fa-file-pdf me-1"></i> PDF + Data</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!--====== End Reports Listing Section ======-->
+{% endblock %}

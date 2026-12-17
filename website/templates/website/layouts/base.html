@@ -8,7 +8,9 @@
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
     <title>{% if seo_settings and not seo_is_fallback and seo_settings.meta_title %}{{ seo_settings.meta_title }}{% else %}{% block title %}AI Digital Ranker{% endblock %}{% endif %}</title>
+
     {% block meta %}
     {% if seo_settings %}
     <meta name="description" content="{{ seo_settings.meta_description }}">
@@ -30,24 +32,21 @@
     <meta name="description" content="AI, Agency, Technology Website">
     {% endif %}
     {% endblock %}
+
     {% if seo_settings and seo_settings.favicon %}
     <link rel="shortcut icon" href="{{ seo_settings.favicon.url }}" type="image/png">
     {% else %}
     <link rel="shortcut icon" href="{% static 'assets/images/fav-bg.png' %}" type="image/png">
     {% endif %}
-    {% include 'website/includes/css.html' %}
-    <!--GSC Code- -->
-    <meta name="google-site-verification" content="SvbaH6JhcRev2q64iwuw6FxVHXHq5CTV3n8hO1WgQdo" />
-    <!--GA Code- -->
-    <!-- Google tag (gtag.js) --> 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TQZ2G9JY8J"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];   
-        function gtag(){dataLayer.push(arguments);}   
-        gtag('js', new Date());   
-        gtag('config', 'G-TQZ2G9JY8J'); 
-    </script>
 
+    {% include 'website/includes/css.html' %}
+
+
+<!--GSC Code- -->
+<meta name="google-site-verification" content="SvbaH6JhcRev2q64iwuw6FxVHXHq5CTV3n8hO1WgQdo" />
+ 
+<!--GA Code- -->
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-TQZ2G9JY8J"></script> <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());   gtag('config', 'G-TQZ2G9JY8J'); </script>
 
 <script type="application/ld+json">
 {
